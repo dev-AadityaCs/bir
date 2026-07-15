@@ -1,0 +1,19 @@
+{
+  "name": "HeartCraft Birthday Card",
+  "short_name": "HeartCraft",
+  "icons": [
+    {
+      "src": "/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "/favicon.ico",
+      "sizes": "48x48",
+      "type": "image/x-icon"
+    }
+  ],
+  "theme_color": "#B45309",
+  "background_color": "#ffffff",
+  "display": "standalone"
+}
